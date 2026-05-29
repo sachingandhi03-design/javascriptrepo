@@ -1,0 +1,15 @@
+let a = 5;
+let b = 10.5;
+let c = "Hello, World!";
+let d = true;
+let e = false;
+let f = null;
+let h;
+console.log(a);
+console.log(b);
+console.log(c);
+console.log(d);
+console.log(e);
+console.log(f);
+console.log(h);
+console.log(a,b,c,d,e,f,h);
